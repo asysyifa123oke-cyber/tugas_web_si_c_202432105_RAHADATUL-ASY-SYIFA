@@ -1,0 +1,68 @@
+/* RAHADATUL ASY-SYIFA_202432105 */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+header {
+    background-color: #2f4358;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin-bottom: 15px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 14px;
+    margin: 0 5px;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+nav a.active {
+    background-color: #3498db;
+}
+
+main {
+    padding: 40px;
+}
+
+main h2 {
+    width: 65%;
+    margin: auto;
+    margin-bottom: 15px;
+}
+
+.styled-table {
+    width: 65%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.styled-table th {
+    background-color: #3498db;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.styled-table td {
+    padding: 12px;
+    border: 1px solid #dcdcdc;
+}
+
+.styled-table tr:nth-child(even) {
+    background-color: #f3f3f3;
+}
